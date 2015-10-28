@@ -10,3 +10,6 @@ npm install jsonwebtoken
 npm install body-parser
 npm install express
 ```
+
+#####Download sample codes
+Download sample codes from [here](https://github.com/Cloudilly/Javascript/tree/master/NodeJS). [App.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js)
