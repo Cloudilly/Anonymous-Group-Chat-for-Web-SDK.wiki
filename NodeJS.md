@@ -12,4 +12,4 @@ npm install express
 ```
 
 #####Download sample codes
-[Download sample codes](https://github.com/Cloudilly/Javascript/tree/master/NodeJS). ExpressJS codes can be found in [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js)
+[Download the NodeJS package](https://github.com/Cloudilly/Javascript/tree/master/NodeJS) and save it to a local directory. Insert "Secret" obtained earlier into [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js). App.js dispenses out signed tokens at _'/tokens'_ endpoint.
