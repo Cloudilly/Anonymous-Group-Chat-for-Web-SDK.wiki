@@ -3,9 +3,8 @@ If you have not already done so, first create an account on [Cloudilly](https://
 
 ![Get secret](https://github.com/cloudilly/images/blob/master/web_getSecret.png)
 
-#####Instantiate server
-Deploy the below 
-
+#####Instantiate ExpressJS server
+We will be using ExpressJS as our application server. Deploy the below dependencies.
 ```
 npm install jsonwebtoken
 npm install body-parser
