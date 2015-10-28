@@ -12,4 +12,4 @@ npm install express
 ```
 
 #####Download sample codes
-[Download the NodeJS package](https://github.com/Cloudilly/Javascript/tree/master/NodeJS) and save it to a local directory. Insert "Secret" obtained earlier into [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js). App.js dispenses out signed tokens at _'/tokens'_ endpoint. [Web plugin](https://github.com/Cloudilly/Javascript/blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token required for subsequent authentication.
+[Download the NodeJS package](https://github.com/Cloudilly/Javascript/tree/master/NodeJS) and save it to a local directory. Insert "Secret" obtained earlier into [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js) where appropriate. App.js dispenses out signed tokens at _'/tokens'_ endpoint. [Web plugin](https://github.com/Cloudilly/Javascript/blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token required for subsequent authentication.
