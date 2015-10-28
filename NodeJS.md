@@ -11,5 +11,8 @@ npm install body-parser
 npm install express
 ```
 
-#####Download sample codes
-[Download the NodeJS files](https://github.com/Cloudilly/Javascript/tree/master/NodeJS) and save them to a local directory. Insert "Secret" obtained earlier into [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](https://github.com/Cloudilly/Javascript/blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
+#####Update Secret
+[Download the NodeJS files](https://github.com/Cloudilly/Javascript/tree/master/NodeJS) and save them to a local directory. Insert _"Secret"_ obtained earlier into [app.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/app.js) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](https://github.com/Cloudilly/Javascript/blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
+
+#####Update Access
+Insert your app name and _"Access"_ into [custom.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/public/custom.js) where appropriate.
