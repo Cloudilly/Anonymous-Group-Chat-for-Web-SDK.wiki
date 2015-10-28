@@ -15,4 +15,4 @@ npm install express
 [Download the NodeJS files](../tree/master/NodeJS) and save them to a local directory. Insert _"Secret"_ obtained earlier into [app.js](../blob/master/NodeJS/app.js) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
 
 #####Update Access
-Insert your app name and _"Access"_ into [custom.js](https://github.com/Cloudilly/Javascript/blob/master/NodeJS/public/custom.js) where appropriate.
+Insert your app name and _"Access"_ into [custom.js](../blob/master/NodeJS/public/custom.js) where appropriate.
