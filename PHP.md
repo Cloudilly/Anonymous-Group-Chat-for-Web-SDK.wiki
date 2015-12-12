@@ -12,7 +12,7 @@ php composer.phar require lcobucci/jwt
 ```
 
 #####Update Secret
-[Download the PHP files](../tree/master/PHP) and save them to a local directory. Insert _"Secret"_ obtained earlier into [app.js](../blob/master/PHP/tokens.php#L6) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
+[Download the PHP files](../tree/master/PHP) and save them to a local directory. Insert _"Secret"_ obtained earlier into [tokens.php](../blob/master/PHP/tokens.php#L6) where appropriate. tokens.php is the PHP file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
 
 #####Update Access
 Insert your _"App Name"_ and _"Access"_ into [custom.js](../blob/master/NodeJS/public/custom.js) where appropriate. Custom.js is the frontend Javascript that calls Cloudilly. Once done, upload all files to the ExpressJS server. Finally, navigate to the authorized URL on your browser to verify connection to Cloudilly. If you have setup the anonymous chat app for other platforms, you should also test if you can send messages across platforms, ie from Web to iOS / Android and vice versa.
