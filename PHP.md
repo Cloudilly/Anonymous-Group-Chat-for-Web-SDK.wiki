@@ -3,16 +3,16 @@ If you have not already done so, first create an account on [Cloudilly](https://
 
 ![Web Console](https://github.com/cloudilly/images/blob/master/web_console.png)
 
-#####Instantiate ExpressJS server
-We will be using ExpressJS as our application server. Deploy the below dependencies.
+#####Install JWT library
+Install JWT library using Composer
 ```
-npm install jsonwebtoken
-npm install body-parser
-npm install express
+cd /var/www
+curl -sS https://getcomposer.org/installer | php
+php composer.phar require lcobucci/jwt
 ```
 
 #####Update Secret
-[Download the NodeJS files](../tree/master/NodeJS) and save them to a local directory. Insert _"Secret"_ obtained earlier into [app.js](../blob/master/NodeJS/app.js) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
+[Download the PHP files](../tree/master/PHP) and save them to a local directory. Insert _"Secret"_ obtained earlier into [app.js](../blob/master/PHP/tokens.php#L6) where appropriate. App.js is the ExpressJS file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
 
 #####Update Access
 Insert your _"App Name"_ and _"Access"_ into [custom.js](../blob/master/NodeJS/public/custom.js) where appropriate. Custom.js is the frontend Javascript that calls Cloudilly. Once done, upload all files to the ExpressJS server. Finally, navigate to the authorized URL on your browser to verify connection to Cloudilly. If you have setup the anonymous chat app for other platforms, you should also test if you can send messages across platforms, ie from Web to iOS / Android and vice versa.
