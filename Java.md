@@ -4,7 +4,7 @@ If you have not already done so, first create an account on [Cloudilly](https://
 ![Web Console](https://github.com/cloudilly/images/blob/master/web_console.png)
 
 #####Instantiate Java application server
-We will be using Tomcat as our application server and add [JWT library](https://github.com/auth0/java-jwt) as dependency. [JAR library 2.1.0](../tree/master/Java/WebContent/WEB-INF/lib) has been added together with this sample project.
+We will be using Tomcat as our application server. Once done, add [JWT library](https://github.com/auth0/java-jwt) as dependency. [JAR library 2.1.0](../tree/master/Java/WebContent/WEB-INF/lib) has been added together with this sample project.
 
 #####Update Secret
 [Download the Java files](../tree/master/Java) and save them to a local directory. Insert _"Secret"_ obtained earlier into [TokensServlet.java](../blob/master/Java/src/com/cloudilly/web/java/TokensServlet.java#L21) where appropriate. TokensServlet.java is the Java file that dispenses out signed tokens at _'/tokens'_ endpoint. Later the [Web plugin](../blob/master/Cloudilly/web.js) will be pointing to this endpoint to retrieve the token needed for subsequent authentication.
